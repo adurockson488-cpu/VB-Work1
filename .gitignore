@@ -1,0 +1,117 @@
+# Windows Forms App Specific - Visual Basic
+*.vb.user
+*.vbproj.user
+*.settings.xml
+*.vbproj.FileListAbsolute.txt
+*.exe
+*.dll
+*.pdb
+*.manifest
+
+# Build output
+bin/
+obj/
+[Bb]uild/
+
+# Visual Studio cache files
+.vs/
+*.csproj.user
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Build output
+*.exe
+*.dll
+*.pdb
+*.xml
+*.exe.config
+*.dll.config
+
+# ClickOnce folders
+publish/
+app.publish/
+
+# Backup & temp files
+*.bak
+*.tmp
+*.log
+*.cache
+*.tlog
+
+# Project-specific
+*.vbproj.vspscc
+*.vbproj.vscc
+*.scc
+*.swp
+
+# Database files
+*.mdf
+*.ldf
+
+# User-specific files
+*.vb.userprefs
+*.vb.config
+*.vb.dll.config
+
+# Application configuration
+app.config
+*.exe.config
+web.config
+
+# Windows specific
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Visual Studio 2017+ cache
+.vs/
+*.ide/
+*.opendb
+*.VC.db
+
+# Visual Studio temp files
+*.tmp
+*.temp
+*/Temp/*
+
+# Visual Studio published files
+*.publish.xml
+*.pubxml
+*.pubxml.user
+
+# Package files
+*.nupkg
+*.zip
+*.7z
+
+# Rider IDE
+.idea/
+
+# VB.NET specific
+*.vb.dll
+*.vb.exe
+*.vb.pdb
+*.vb.xml
+
+# ClickOnce
+*.application
+*.publish
+*.vshost.exe
+*.vshost.exe.config
+*.vshost.exe.manifest
+
+# Database files
+*.mdf
+*.ldf
+*.sdf
+
+# Diagnostic files
+*.diasymreader.dll
+*.log
+*.etl
+
+# Project backup
+*.vbproj.bak
+*.sln.bak
